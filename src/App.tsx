@@ -231,7 +231,7 @@ export default function App() {
 
         {step<5&&(
           <div className="flex items-center mb-6 gap-1">
-            {steps.slice(0,4).map((s,i)=>(
+            {steps.slice(0,4).map((_,i)=>(
               <div key={i} className="flex items-center flex-1">
                 <div className={`w-7 h-7 rounded-full flex items-center justify-center text-xs font-bold flex-shrink-0 ${step>i+1?"bg-green-500 text-white":step===i+1?"bg-blue-600 text-white":"bg-gray-200 text-gray-500"}`}>{step>i+1?"✓":i+1}</div>
                 {i<3&&<div className={`h-1 flex-1 mx-1 rounded ${step>i+1?"bg-green-400":"bg-gray-200"}`}/>}
